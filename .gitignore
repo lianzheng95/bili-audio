@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Generated audio
+downloads/
+output/
+*.part
+
+# Secrets and local configuration
+cookies.txt
+*.cookies
+.env
+
+# OS
+.DS_Store
+Thumbs.db
