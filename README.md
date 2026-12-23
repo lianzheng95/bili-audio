@@ -2,6 +2,7 @@
 
 从 B 站视频提取**高质量、带标签和封面**的音频。基于 [yt-dlp](https://github.com/yt-dlp/yt-dlp) 和 [ffmpeg](https://ffmpeg.org/)，一条命令即可得到适合导入本地播放器的音频文件。
 
+[![CI](https://github.com/lianzheng95/bili-audio/actions/workflows/ci.yml/badge.svg)](https://github.com/lianzheng95/bili-audio/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 

@@ -1,6 +1,6 @@
 # 发布到 GitHub
 
-这个仓库已经发布到 <https://github.com/lianzheng95/bili-audio>，默认分支是 `main`。`pyproject.toml`、MIT 许可证、单元测试和文档都已就位。
+这个仓库已经发布到 <https://github.com/lianzheng95/bili-audio>，默认分支是 `main`。`pyproject.toml`、MIT 许可证、CI 工作流、单元测试和文档都已就位。
 
 ## 首次推送
 
@@ -43,7 +43,7 @@ git commit -m "Initial commit: bili-audio"
 
 ## 保持仓库 URL 一致
 
-如果以后迁移仓库，请同步更新 `README.md`、`CHANGELOG.md`、`pyproject.toml` 和本文档中的仓库 URL，避免安装命令指向旧地址。
+如果以后迁移仓库，请同步更新 `README.md`、`CHANGELOG.md`、`pyproject.toml` 和本文档中的仓库 URL，避免安装命令和 CI 徽章指向旧地址。
 
 ## 发布前检查
 
@@ -54,7 +54,7 @@ ruff format --check .
 python -m build
 ```
 
-提交前请确保上面的本地检查全部通过。
+CI 会在每次 push 和 pull request 上运行 lint、测试和构建。首次推送后，在 GitHub 仓库的 Actions 页面确认工作流通过。
 
 ## 发布版本
 

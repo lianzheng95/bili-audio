@@ -13,4 +13,4 @@ All notable changes to this project are documented in this file.
 - Cross-platform filename template support with sanitization.
 - Cookie, browser-cookie, proxy, and custom ffmpeg options.
 - Agent Skill definition at `.agents/skills/bili-audio/SKILL.md`.
-- Offline test suite with ffmpeg integration tests.
+- Offline test suite with ffmpeg integration tests and CI workflow.
